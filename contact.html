@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact Europe's Last Chance for inquiries, volunteering, or membership." />
+    <title>Contact | Europe's Last Chance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="page-loader" role="status" aria-live="polite">
+      <div class="loader-ring" aria-hidden="true"></div>
+      <p>Loading page</p>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html" aria-label="ELC home">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="images/ELC.png" alt="" />
+          </span>
+          <strong>Europe's Last Chance</strong>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="manifesto.html">Manifesto</a></li>
+            <li><a href="policies.html">Policies</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="join.html">Join</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="container" style="padding-top: 4rem;">
+        <div class="section-heading reveal">
+          <div class="eyebrow">Contact</div>
+          <h1>Get in touch</h1>
+          <p>We welcome inquiries about volunteering, events, membership, and public engagement.</p>
+        </div>
+      </section>
+
+      <section class="container reveal">
+        <div class="form-grid">
+          <div class="contact-card">
+            <h2>Contact details</h2>
+            <p><strong>Email:</strong> europeslast.chance@web.de</p>
+            <p><strong>Headquarters:</strong> Kirchheim unter Teck, Germany</p>
+            <div class="social-links" aria-label="Social media links">
+              <a href="https://www.instagram.com/europeslastchance/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">IG</a>
+              <a href="https://www.tiktok.com/@europeslast.chance" aria-label="TikTok" target="_blank" rel="noopener noreferrer">TT</a>
+            </div>
+            <div class="glass-card" style="margin-top:1.2rem; min-height:220px; display:grid; place-items:center; color:var(--color-muted);">Map placeholder</div>
+          </div>
+          <form id="contact-form" class="form-card" novalidate>
+            <div class="form-grid">
+              <div class="full">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+              <div>
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic">
+                  <option>General inquiry</option>
+                  <option>Volunteer</option>
+                  <option>Membership</option>
+                  <option>Media</option>
+                </select>
+              </div>
+              <div class="full">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="How can we help?" required></textarea>
+              </div>
+              <div class="full">
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                <button class="btn btn-primary" type="submit">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <img src="images/ELC.png" alt="" />
+            </span>
+            <strong>Europe's Last Chance</strong>
+          </a>
+          <p>Protect Europe. Build the Future.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="manifesto.html">Manifesto</a></li>
+            <li><a href="policies.html">Policies</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Resources</h3>
+          <ul class="footer-links">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="join.html">Join Us</a></li>
+            <li><a href="news.html">News</a></li>
+          </ul>
+        </div>
+        <div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" type="button" aria-label="Scroll to top">↑</button>
+    <script src="js/script.js"></script>
+  </body>
+</html>
